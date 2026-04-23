@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invitation Share Preview Bengali</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Tiro+Bangla&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+      }
+
+      body {
+        position: relative;
+        display: grid;
+        place-items: center;
+        background:
+          radial-gradient(circle at 50% 10%, rgba(255, 252, 246, 0.92), transparent 28%),
+          linear-gradient(180deg, #f5efe4 0%, #f8f4ed 54%, #ece4d5 100%);
+        color: #1f1c18;
+        font-family: "Hind Siliguri", sans-serif;
+      }
+
+      body::before {
+        content: "";
+        position: absolute;
+        inset: 18px;
+        border: 1px solid rgba(114, 119, 91, 0.12);
+        border-radius: 30px;
+      }
+
+      body::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.04)),
+          repeating-linear-gradient(115deg, rgba(86, 63, 41, 0.024) 0 2px, transparent 2px 14px);
+        pointer-events: none;
+      }
+
+      .canvas {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        display: grid;
+        place-items: center;
+      }
+
+      .card {
+        position: relative;
+        width: 620px;
+        height: 462px;
+        padding: 24px 40px;
+        border-radius: 34px;
+        overflow: hidden;
+        border: 1px solid rgba(64, 51, 37, 0.12);
+        background:
+          linear-gradient(180deg, rgba(255, 252, 247, 0.98), rgba(245, 236, 224, 0.92)),
+          radial-gradient(circle at top center, rgba(219, 192, 165, 0.14), transparent 36%);
+        box-shadow:
+          0 24px 60px rgba(69, 53, 33, 0.14),
+          inset 0 1px 0 rgba(255, 255, 255, 0.66);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        text-align: center;
+      }
+
+      .card::before {
+        content: "";
+        position: absolute;
+        inset: 14px;
+        border: 1px solid rgba(181, 138, 88, 0.12);
+        border-radius: 26px;
+        pointer-events: none;
+      }
+
+      .top {
+        position: relative;
+        z-index: 1;
+      }
+
+      .chip {
+        display: inline-block;
+        margin-bottom: 12px;
+        padding: 10px 15px;
+        border-radius: 999px;
+        border: 1px solid rgba(64, 51, 37, 0.1);
+        background: rgba(255, 251, 245, 0.88);
+        font-size: 13px;
+        letter-spacing: 0.04em;
+        color: #6a6258;
+      }
+
+      .eyebrow {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.45;
+        color: #6a6258;
+      }
+
+      .script {
+        margin: 10px 0 0;
+        font-family: "Tiro Bangla", "Noto Serif Bengali", serif;
+        font-size: 26px;
+        line-height: 1.16;
+        color: #b58a58;
+      }
+
+      h1 {
+        margin: 10px 0 10px;
+        font-family: "Noto Serif Bengali", serif;
+        font-size: 46px;
+        line-height: 1.04;
+        font-weight: 600;
+      }
+
+      .connector {
+        display: block;
+        margin: 0.12em 0 0.08em;
+        color: #9f6944;
+        font-family: "Tiro Bangla", "Noto Serif Bengali", serif;
+        font-size: 22px;
+        line-height: 1;
+      }
+
+      .lead {
+        max-width: 450px;
+        margin: 0 auto;
+        font-size: 16px;
+        line-height: 1.56;
+        color: #6a6258;
+      }
+
+      .facts {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        gap: 0;
+      }
+
+      .fact {
+        padding: 9px 0;
+        border-top: 1px solid rgba(64, 51, 37, 0.09);
+      }
+
+      .fact:last-child {
+        border-bottom: 1px solid rgba(64, 51, 37, 0.09);
+      }
+
+      .label {
+        display: block;
+        margin-bottom: 4px;
+        font-size: 12px;
+        line-height: 1.45;
+        color: #6a6258;
+      }
+
+      .value {
+        display: block;
+        font-family: "Noto Serif Bengali", serif;
+        font-size: 21px;
+        line-height: 1.18;
+        color: #1f1c18;
+      }
+
+      .subvalue {
+        display: block;
+        margin-top: 4px;
+        font-size: 14px;
+        line-height: 1.55;
+        color: #6a6258;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="canvas">
+      <article class="card">
+        <div class="top">
+          <div class="chip">০৭ . ০৫ . ২০২৬</div>
+          <p class="eyebrow">এনগেজমেন্ট লাঞ্চ নিমন্ত্রণ</p>
+          <p class="script">পরিবারের আশীর্বাদে</p>
+          <h1>
+            দীপাঞ্জন
+            <span class="connector">ও</span>
+            উপাসনা
+          </h1>
+          <p class="lead">আমাদের আন্তরিক এনগেজমেন্ট লাঞ্চে আপনাকে সস্নেহ নিমন্ত্রণ।</p>
+        </div>
+        <div class="facts">
+          <div class="fact">
+            <span class="label">তারিখ</span>
+            <span class="value">বৃহস্পতিবার, ৭ মে ২০২৬</span>
+          </div>
+          <div class="fact">
+            <span class="label">স্থান</span>
+            <span class="value">পুষ্পাঞ্জলি</span>
+            <span class="subvalue">দুর্গাপুর</span>
+          </div>
+          <div class="fact">
+            <span class="label">অনুষ্ঠান</span>
+            <span class="value">এনগেজমেন্ট লাঞ্চ</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </body>
+</html>

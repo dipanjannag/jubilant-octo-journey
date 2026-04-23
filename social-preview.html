@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invitation Share Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+      }
+
+      body {
+        position: relative;
+        display: grid;
+        place-items: center;
+        background:
+          radial-gradient(circle at 50% 10%, rgba(255, 252, 246, 0.92), transparent 28%),
+          linear-gradient(180deg, #f5efe4 0%, #f8f4ed 54%, #ece4d5 100%);
+        color: #1f1c18;
+        font-family: "Manrope", sans-serif;
+      }
+
+      body::before {
+        content: "";
+        position: absolute;
+        inset: 18px;
+        border: 1px solid rgba(114, 119, 91, 0.12);
+        border-radius: 30px;
+      }
+
+      body::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.04)),
+          repeating-linear-gradient(115deg, rgba(86, 63, 41, 0.024) 0 2px, transparent 2px 14px);
+        pointer-events: none;
+      }
+
+      .canvas {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        display: grid;
+        place-items: center;
+      }
+
+      .card {
+        position: relative;
+        width: 620px;
+        height: 462px;
+        padding: 24px 40px;
+        border-radius: 34px;
+        overflow: hidden;
+        border: 1px solid rgba(64, 51, 37, 0.12);
+        background:
+          linear-gradient(180deg, rgba(255, 252, 247, 0.98), rgba(245, 236, 224, 0.92)),
+          radial-gradient(circle at top center, rgba(219, 192, 165, 0.14), transparent 36%);
+        box-shadow:
+          0 24px 60px rgba(69, 53, 33, 0.14),
+          inset 0 1px 0 rgba(255, 255, 255, 0.66);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        text-align: center;
+      }
+
+      .card::before {
+        content: "";
+        position: absolute;
+        inset: 14px;
+        border: 1px solid rgba(181, 138, 88, 0.12);
+        border-radius: 26px;
+        pointer-events: none;
+      }
+
+      .top {
+        position: relative;
+        z-index: 1;
+      }
+
+      .chip {
+        display: inline-block;
+        margin-bottom: 12px;
+        padding: 10px 15px;
+        border-radius: 999px;
+        border: 1px solid rgba(64, 51, 37, 0.1);
+        background: rgba(255, 251, 245, 0.88);
+        font-size: 12px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: #6a6258;
+      }
+
+      .eyebrow {
+        margin: 0;
+        font-size: 12px;
+        letter-spacing: 0.28em;
+        text-transform: uppercase;
+        color: #6a6258;
+      }
+
+      .script {
+        margin: 10px 0 0;
+        font-family: "Corinthia", cursive;
+        font-size: 34px;
+        line-height: 0.94;
+        color: #b58a58;
+      }
+
+      h1 {
+        margin: 10px 0 10px;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 56px;
+        line-height: 0.9;
+        font-weight: 600;
+        letter-spacing: -0.03em;
+      }
+
+      .connector {
+        display: block;
+        margin: 0.06em 0;
+        color: #9f6944;
+        font-style: italic;
+        font-size: 38px;
+        line-height: 0.9;
+      }
+
+      .lead {
+        max-width: 430px;
+        margin: 0 auto;
+        font-size: 15px;
+        line-height: 1.46;
+        color: #6a6258;
+      }
+
+      .facts {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        gap: 0;
+      }
+
+      .fact {
+        padding: 8px 0;
+        border-top: 1px solid rgba(64, 51, 37, 0.09);
+      }
+
+      .fact:last-child {
+        border-bottom: 1px solid rgba(64, 51, 37, 0.09);
+      }
+
+      .label {
+        display: block;
+        margin-bottom: 4px;
+        font-size: 11px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: #6a6258;
+      }
+
+      .value {
+        display: block;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 23px;
+        line-height: 1.04;
+        color: #1f1c18;
+      }
+
+      .subvalue {
+        display: block;
+        margin-top: 3px;
+        font-size: 13px;
+        line-height: 1.4;
+        color: #6a6258;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="canvas">
+      <article class="card">
+        <div class="top">
+          <div class="chip">07 . 05 . 2026</div>
+          <p class="eyebrow">Engagement Lunch Invitation</p>
+          <p class="script">With the blessings of our families</p>
+          <h1>
+            Dipanjan
+            <span class="connector">&</span>
+            Upasona
+          </h1>
+          <p class="lead">Please join us for our intimate engagement lunch celebration.</p>
+        </div>
+        <div class="facts">
+          <div class="fact">
+            <span class="label">Date</span>
+            <span class="value">Thursday, 7 May 2026</span>
+          </div>
+          <div class="fact">
+            <span class="label">Venue</span>
+            <span class="value">Pushpanjali</span>
+            <span class="subvalue">Durgapur</span>
+          </div>
+          <div class="fact">
+            <span class="label">Occasion</span>
+            <span class="value">Engagement Lunch</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </body>
+</html>

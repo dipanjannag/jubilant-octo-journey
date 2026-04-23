@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Local Python environment and caches used for preview generation
+.venv/
+__pycache__/
+*.py[cod]
+
+# Social preview render intermediates
+social-preview*.png
+
+# Original source photos are not used by the hosted site
+photos/*.jpg
+photos/*.jpeg
+photos/*.png
+
+# Keep the optimized photos that are actually served
+!photos/optimized/
+!photos/optimized/**
